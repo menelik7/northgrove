@@ -42,6 +42,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# docs / design handoff (kept local, not versioned)
+/docs
+
 # local agent/editor settings
 /.claude
 /.cursor

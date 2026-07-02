@@ -1,30 +1,32 @@
 @import "tailwindcss";
 
 /*
-  Northgrove design tokens. Tailwind v4: tokens declared here become utilities
-  (e.g. bg-paper, text-pine, font-sans). Seeded from the neutral parent-brand
-  direction (pine accent on cool off-white); refine to match the final design.
+  Northgrove design tokens — from docs/design_handoff_northgrove_site/README.md.
+  Tailwind v4: tokens declared here become utilities (e.g. bg-paper, text-pine,
+  font-sans). Hairlines/borders use the ink color at alpha (border-ink/8, /10,
+  /18) rather than dedicated tokens.
 */
 @theme {
   /* Brand palette */
-  --color-paper: #fbfbf9; /* page bg */
-  --color-paper-2: #f3f4f0; /* alt section bg */
-  --color-ink: #0f1613; /* headings, primary text */
-  --color-ink-soft: #3a4640; /* body text */
-  --color-muted: #6b7772; /* captions, hints */
-  --color-line: #e4e7e4; /* hairline borders */
-  --color-pine: #1f4d3a; /* accent, buttons */
-  --color-pine-2: #2f6b50; /* accent hover */
+  --color-paper: #f4f6f3; /* page background */
+  --color-panel: #edf0ec; /* alt section + footer background */
+  --color-card: #ffffff; /* card surfaces */
+  --color-ink: #1c2321; /* headings, near-black text (rgb 28,35,33) */
+  --color-body: #4a534f; /* muted body text */
+  --color-muted: #5a635f; /* footer text */
+  --color-pine: #1f4a3a; /* accent — deep pine green */
+  --color-pine-dark: #173829; /* accent hover */
 
   /* Type */
-  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-sans: var(--font-schibsted), system-ui, sans-serif;
 
-  /* Shape */
-  --radius-card: 16px;
-  --radius-pill: 999px;
+  /* Breakpoints (design uses max-width 820 / 540) */
+  --breakpoint-sm: 540px;
+  --breakpoint-md: 820px;
+}
 
-  /* Single responsive breakpoint */
-  --breakpoint-md: 768px;
+html {
+  scroll-behavior: smooth;
 }
 
 html,
@@ -32,6 +34,11 @@ body {
   background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-pine);
+  color: var(--color-paper);
 }
 
 /* Tailwind v4 dropped the default pointer cursor on buttons — restore it. */

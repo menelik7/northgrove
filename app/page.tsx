@@ -1,15 +1,45 @@
+import { Header } from "@/components/Header";
+import { Hero } from "@/components/Hero";
+import { WhatWeDo } from "@/components/WhatWeDo";
+import { Products } from "@/components/Products";
+import { Contact } from "@/components/Contact";
+import { Footer } from "@/components/Footer";
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Northgrove AS",
+  url: "https://northgrove.io",
+  email: "admin@northgrove.io",
+  logo: "https://northgrove.io/favicon/android-chrome-512.png",
+  description:
+    "Northgrove AS is a Norwegian software company that builds and operates apps, SaaS, and digital products from the ground up.",
+  identifier: "938 021 422",
+  foundingDate: "2026",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Tångane 13",
+    postalCode: "6812",
+    addressLocality: "Førde",
+    addressCountry: "NO",
+  },
+};
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center px-6 text-center">
-      <span className="mb-4 text-sm font-semibold uppercase tracking-widest text-pine-2">
-        Northgrove AS
-      </span>
-      <h1 className="max-w-2xl text-4xl font-bold tracking-tight text-ink md:text-5xl">
-        We build and operate software and digital products.
-      </h1>
-      <p className="mt-6 max-w-xl text-lg text-ink-soft">
-        Scaffolding in place — the landing page design drops in here next.
-      </p>
-    </main>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
+      <Header />
+      <main id="top">
+        <Hero />
+        <WhatWeDo />
+        <Products />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 }
