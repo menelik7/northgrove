@@ -1,9 +1,13 @@
+import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { WhatWeDo } from "@/components/WhatWeDo";
 import { Products } from "@/components/Products";
+import { Founder } from "@/components/Founder";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
+import { getDictionary } from "./dictionaries";
+import { hasLocale } from "./i18n-config";
 
 const organizationJsonLd = {
   "@context": "https://schema.org",
@@ -25,21 +29,30 @@ const organizationJsonLd = {
   },
 };
 
-export default function Home() {
+export default async function Home({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  if (!hasLocale(lang)) notFound();
+  const dict = getDictionary(lang);
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
       />
-      <Header />
+      <Header dict={dict} locale={lang} />
       <main id="top">
-        <Hero />
-        <WhatWeDo />
-        <Products />
-        <Contact />
+        <Hero dict={dict} />
+        <WhatWeDo dict={dict} />
+        <Products dict={dict} />
+        <Founder dict={dict} />
+        <Contact dict={dict} />
       </main>
-      <Footer />
+      <Footer dict={dict} />
     </>
   );
 }

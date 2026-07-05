@@ -1,7 +1,8 @@
 import { Container } from "./Container";
 import { Logomark } from "./Logomark";
+import type { Dictionary } from "@/app/[lang]/dictionaries/en";
 
-export function Footer() {
+export function Footer({ dict }: { dict: Dictionary }) {
   return (
     <footer className="border-t border-ink/10 bg-panel">
       <Container className="flex flex-wrap items-center justify-between gap-4 py-[44px]">
@@ -15,7 +16,7 @@ export function Footer() {
         </div>
         <div className="flex flex-wrap gap-x-[26px] gap-y-2 text-[14px] text-muted">
           <span>Org.nr 938 021 422</span>
-          <span>Tångane 13, 6812 Førde, Norway</span>
+          <span>{dict.footer.address}</span>
           <a
             href="mailto:admin@northgrove.io"
             className="text-muted transition-colors hover:text-pine"
