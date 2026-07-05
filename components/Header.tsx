@@ -40,7 +40,7 @@ export function Header({ dict, locale }: { dict: Dictionary; locale: Locale }) {
           <LocaleSwitcher locale={locale} />
           <a
             href="#contact"
-            className="rounded-[8px] bg-pine px-[19px] py-[9px] text-[15px] font-semibold text-paper transition-colors hover:bg-pine-dark"
+            className="rounded-[8px] bg-pine px-[19px] py-[9px] text-[15px] font-semibold text-paper transition-colors hover:bg-pine-dark max-md:hidden"
           >
             {dict.nav.contact}
           </a>
