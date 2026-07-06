@@ -9,7 +9,7 @@ export const en = {
     title: "Northgrove — We build and operate software and digital products",
     // metaDesc mirrors the hero subhead, per the handoff.
     description:
-      "A Norwegian software company. We design apps, SaaS, and digital tools from the ground up, and we publish products people use every day.",
+      "Rooted in Sogn og Fjordane. We design apps, SaaS, and digital tools from the ground up, and publish products people use every day.",
   },
   nav: {
     whatWeDo: "What we do",
@@ -20,7 +20,7 @@ export const en = {
   hero: {
     eyebrow: "Norwegian software company",
     title: "We build and operate software and digital products.",
-    body: "A Norwegian software company. We design apps, SaaS, and digital tools from the ground up, and we publish products people use every day.",
+    body: "Rooted in Sogn og Fjordane. We design apps, SaaS, and digital tools from the ground up, and publish products people use every day.",
     ctaProducts: "See our products",
     ctaContact: "Get in touch",
   },

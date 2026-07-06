@@ -10,7 +10,7 @@ export const nn: Dictionary = {
     title: "Northgrove — Vi byggjer og driftar programvare og digitale produkt",
     // metaDesc mirrors the hero subhead, per the handoff.
     description:
-      "Eit norsk programvareselskap. Vi designar appar, SaaS og digitale verktøy frå grunnen av, og gjev ut produkt folk brukar kvar dag.",
+      "Rotfesta i Sogn og Fjordane. Vi designar appar, SaaS og digitale verktøy frå grunnen av, og gjev ut produkt folk brukar kvar dag.",
   },
   nav: {
     whatWeDo: "Det vi gjer",
@@ -21,7 +21,7 @@ export const nn: Dictionary = {
   hero: {
     eyebrow: "Norsk programvareselskap",
     title: "Vi byggjer og driftar programvare og digitale produkt.",
-    body: "Eit norsk programvareselskap. Vi designar appar, SaaS og digitale verktøy frå grunnen av, og gjev ut produkt folk brukar kvar dag.",
+    body: "Rotfesta i Sogn og Fjordane. Vi designar appar, SaaS og digitale verktøy frå grunnen av, og gjev ut produkt folk brukar kvar dag.",
     ctaProducts: "Sjå produkta våre",
     ctaContact: "Ta kontakt",
   },
