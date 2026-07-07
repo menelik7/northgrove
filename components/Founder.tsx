@@ -19,7 +19,7 @@ export function Founder({ dict }: { dict: Dictionary }) {
           {t.heading}
         </h2>
         <div className="grid grid-cols-[340px_1fr] items-start gap-[60px] max-md:grid-cols-1 max-md:gap-8">
-          <div className="relative aspect-[433/500] w-full overflow-hidden rounded-[16px] border border-ink/8 shadow-[0_22px_50px_rgba(28,35,33,0.14)] max-md:max-w-[300px]">
+          <div className="relative aspect-[433/500] w-full overflow-hidden rounded-[16px] border border-ink/8 shadow-[0_2px_6px_rgba(28,35,33,0.05),0_26px_56px_rgba(28,35,33,0.18)] max-md:max-w-[300px]">
             <Image
               src="/images/menelik.png"
               alt="Menelik Tefera, Founder & CEO of Northgrove AS"

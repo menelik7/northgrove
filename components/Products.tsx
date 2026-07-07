@@ -1,6 +1,6 @@
-import Image from "next/image";
 import { Container } from "./Container";
 import { Eyebrow } from "./Eyebrow";
+import { GrovbitePhones } from "./GrovbitePhones";
 import type { Dictionary } from "@/app/[lang]/dictionaries/en";
 
 export function Products({ dict }: { dict: Dictionary }) {
@@ -38,16 +38,7 @@ export function Products({ dict }: { dict: Dictionary }) {
               </svg>
             </a>
           </div>
-          <div className="relative flex min-h-[380px] items-end justify-center overflow-hidden rounded-[14px] border border-ink/8 bg-[linear-gradient(158deg,#26543f_0%,#16352a_100%)] p-[44px_44px_0] max-md:order-first max-md:min-h-[260px]">
-            <Image
-              src="/images/grovbite-app.png"
-              alt="Grovbite meal-planning app"
-              width={1320}
-              height={2868}
-              sizes="(max-width: 820px) 80vw, 268px"
-              className="block h-auto w-full max-w-[268px] rounded-t-[32px] shadow-[0_26px_64px_rgba(0,0,0,0.36)]"
-            />
-          </div>
+          <GrovbitePhones />
         </div>
       </Container>
     </section>

@@ -48,3 +48,25 @@ body {
     cursor: pointer;
   }
 }
+
+/* Gentle float for the two Grovbite phones (see components/GrovbitePhones.tsx).
+   The `motion-reduce:animate-none` utility on each phone disables these under
+   prefers-reduced-motion. */
+@keyframes ngFloatA {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-16px);
+  }
+}
+@keyframes ngFloatB {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(13px);
+  }
+}
