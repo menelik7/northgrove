@@ -8,12 +8,30 @@ import { LOCALES, hasLocale } from "./i18n-config";
 // Pine ground, light logomark + Schibsted Grotesk wordmark, localized eyebrow
 // and tagline pulled from the dictionary. Next auto-injects og:image +
 // twitter:image (via fallback) for each locale route.
-export const alt = "Northgrove — Software company";
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+const size = { width: 1200, height: 630 };
+const contentType = "image/png";
 
 export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
+}
+
+// `alt` is localized per route, so it lives here rather than in a static `alt`
+// export (which can't read `params`). Note: params is a plain object in
+// generateImageMetadata — only the component below receives it as a promise.
+export function generateImageMetadata({
+  params,
+}: {
+  params: { lang: string };
+}) {
+  const dict = getDictionary(hasLocale(params.lang) ? params.lang : "en");
+  return [
+    {
+      id: "og",
+      alt: `Northgrove — ${dict.hero.eyebrow}`,
+      size,
+      contentType,
+    },
+  ];
 }
 
 // readFile returns a Buffer that may view a pooled allocation; copy into an
