@@ -8,7 +8,7 @@ import { LOCALES, hasLocale } from "./i18n-config";
 // Pine ground, light logomark + Schibsted Grotesk wordmark, localized eyebrow
 // and tagline pulled from the dictionary. Next auto-injects og:image +
 // twitter:image (via fallback) for each locale route.
-export const alt = "Northgrove — Norwegian software company";
+export const alt = "Northgrove — Software company";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

@@ -9,7 +9,7 @@ export const en = {
     title: "Northgrove — We build and operate software and digital products",
     // metaDesc mirrors the hero subhead, per the handoff.
     description:
-      "Rooted in Sogn og Fjordane. We design apps, SaaS, and digital tools from the ground up, and publish products people use every day.",
+      "Based in Sogn og Fjordane. We design apps, SaaS, and digital tools from the ground up, and publish products people use every day.",
   },
   nav: {
     whatWeDo: "What we do",
@@ -18,9 +18,9 @@ export const en = {
     contact: "Contact",
   },
   hero: {
-    eyebrow: "Norwegian software company",
+    eyebrow: "Software company",
     title: "We build and operate software and digital products.",
-    body: "Rooted in Sogn og Fjordane. We design apps, SaaS, and digital tools from the ground up, and publish products people use every day.",
+    body: "Based in Sogn og Fjordane. We design apps, SaaS, and digital tools from the ground up, and publish products people use every day.",
     ctaProducts: "See our products",
     ctaContact: "Get in touch",
   },
@@ -51,7 +51,7 @@ export const en = {
     eyebrow: "Founder",
     heading: "The person behind Northgrove.",
     role: "Founder & CEO, Northgrove AS",
-    bio: "Northgrove is founded and run by Menelik Tefera, a software engineer who builds products end to end. He designed, built, and shipped Grovbite himself: the apps, the backend, and the AI behind them. Before founding Northgrove he worked as a developer in Norwegian banking. He's based in Førde, on Norway's west coast.",
+    bio: "Northgrove is founded and run by Menelik Tefera, a software engineer who builds products end to end. Before founding Northgrove he worked as a developer in Norwegian banking. He's based in Førde, on Norway's west coast.",
   },
   contact: {
     heading: "Work with Northgrove.",

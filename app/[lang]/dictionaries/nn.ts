@@ -10,7 +10,7 @@ export const nn: Dictionary = {
     title: "Northgrove — Vi byggjer og driftar programvare og digitale produkt",
     // metaDesc mirrors the hero subhead, per the handoff.
     description:
-      "Rotfesta i Sogn og Fjordane. Vi designar appar, SaaS og digitale verktøy frå grunnen av, og gjev ut produkt folk brukar kvar dag.",
+      "Basert i Sogn og Fjordane. Vi designar appar, SaaS og digitale verktøy frå grunnen av, og gjev ut produkt folk brukar kvar dag.",
   },
   nav: {
     whatWeDo: "Det vi gjer",
@@ -19,9 +19,9 @@ export const nn: Dictionary = {
     contact: "Kontakt",
   },
   hero: {
-    eyebrow: "Norsk programvareselskap",
+    eyebrow: "Programvareselskap",
     title: "Vi byggjer og driftar programvare og digitale produkt.",
-    body: "Rotfesta i Sogn og Fjordane. Vi designar appar, SaaS og digitale verktøy frå grunnen av, og gjev ut produkt folk brukar kvar dag.",
+    body: "Basert i Sogn og Fjordane. Vi designar appar, SaaS og digitale verktøy frå grunnen av, og gjev ut produkt folk brukar kvar dag.",
     ctaProducts: "Sjå produkta våre",
     ctaContact: "Ta kontakt",
   },
@@ -52,7 +52,7 @@ export const nn: Dictionary = {
     eyebrow: "Grunnleggjar",
     heading: "Personen bak Northgrove.",
     role: "Grunnleggjar og dagleg leiar, Northgrove AS",
-    bio: "Northgrove er grunnlagt og driven av Menelik Tefera, ein programvareutviklar som byggjer produkt heile vegen. Han har designa, bygd og lansert Grovbite sjølv: appane, backend-en og KI-en bak dei. Før han grunnla Northgrove jobba han som utviklar i norsk bank. Han held til i Førde, på Vestlandet.",
+    bio: "Northgrove er grunnlagt og driven av Menelik Tefera, ein programvareutviklar som byggjer produkt heile vegen. Før han grunnla Northgrove jobba han som utviklar i norsk bank. Han held til i Førde, på Vestlandet.",
   },
   contact: {
     heading: "Samarbeid med Northgrove.",

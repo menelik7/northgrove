@@ -17,7 +17,7 @@ const organizationJsonLd = {
   email: "admin@northgrove.io",
   logo: "https://northgrove.io/favicon/android-chrome-512.png",
   description:
-    "Northgrove AS is a Norwegian software company that builds and operates apps, SaaS, and digital products from the ground up.",
+    "Northgrove AS is a software company that builds and operates apps, SaaS, and digital products from the ground up.",
   identifier: "938 021 422",
   foundingDate: "2026",
   address: {
