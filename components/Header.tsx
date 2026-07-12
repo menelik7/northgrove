@@ -6,7 +6,7 @@ import type { Locale } from "@/app/[lang]/i18n-config";
 
 export function Header({ dict, locale }: { dict: Dictionary; locale: Locale }) {
 	return (
-		<header className="sticky top-0 z-50 border-b border-ink/8 bg-paper/82 backdrop-blur-[12px]">
+		<header className="sticky top-0 z-50 border-b border-ink/8 bg-paper/82 backdrop-blur-md">
 			<Container className="flex h-18 items-center justify-between">
 				<a href="#top" className="flex items-center gap-1 text-ink">
 					<span className="inline-flex text-pine">

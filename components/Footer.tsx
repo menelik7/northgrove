@@ -8,7 +8,7 @@ export function Footer({ dict }: { dict: Dictionary }) {
 			<Container className="flex flex-wrap items-center justify-between gap-4 py-11">
 				<div className="flex items-center gap-1 text-ink">
 					<span className="inline-flex text-pine">
-						<Logomark size={20} />
+						<Logomark size={22} />
 					</span>
 					<span className="text-[16px] font-bold tracking-[-0.02em]">
 						Northgrove AS
