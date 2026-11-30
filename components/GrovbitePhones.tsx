@@ -8,6 +8,17 @@ import { useEffect, useRef } from "react";
 // phone floats gently (keyframes in globals.css) and shifts with the pointer
 // for a subtle parallax. Client-only because of the pointer handler; the float
 // animations self-disable under prefers-reduced-motion via `motion-reduce`.
+// The captures are clean status-bar shots with no hardware cutout, so the
+// Dynamic Island is drawn over them, sized as a share of the screen.
+function DynamicIsland() {
+	return (
+		<div
+			aria-hidden
+			className="absolute left-1/2 top-[1.3%] h-[3.9%] w-[28.5%] -translate-x-1/2 rounded-full bg-black"
+		/>
+	);
+}
+
 export function GrovbitePhones() {
 	const stageRef = useRef<HTMLDivElement>(null);
 
@@ -87,7 +98,7 @@ export function GrovbitePhones() {
 				}}
 			/>
 
-			{/* Back phone — grocery list */}
+			{/* Back phone — recipe detail */}
 			<div
 				data-depth="0.55"
 				className="absolute bottom-[-8%] right-[4%] z-[1] w-[clamp(158px,40%,208px)] transition-transform duration-[420ms] ease-[cubic-bezier(.2,.7,.2,1)]"
@@ -100,14 +111,17 @@ export function GrovbitePhones() {
 								"0 30px 62px rgba(0,0,0,0.46), inset 0 0 0 1px rgba(255,255,255,0.07)",
 						}}
 					>
-						<Image
-							src="/images/grovbite-app-recipe.png"
-							alt="Grovbite grocery list"
-							width={1320}
-							height={2868}
-							sizes="(max-width: 820px) 40vw, 208px"
-							className="block h-auto w-full rounded-[28px]"
-						/>
+						<div className="relative">
+							<Image
+								src="/images/grovbite-app-recipe.png"
+								alt="Grovbite recipe view"
+								width={1320}
+								height={2868}
+								sizes="(max-width: 820px) 40vw, 208px"
+								className="block h-auto w-full rounded-[28px]"
+							/>
+							<DynamicIsland />
+						</div>
 					</div>
 				</div>
 			</div>
@@ -125,14 +139,17 @@ export function GrovbitePhones() {
 								"0 42px 84px rgba(0,0,0,0.52), inset 0 0 0 1px rgba(255,255,255,0.09)",
 						}}
 					>
-						<Image
-							src="/images/grovbite-app.png"
-							alt="Grovbite weekly meal plan"
-							width={1320}
-							height={2868}
-							sizes="(max-width: 820px) 46vw, 236px"
-							className="block h-auto w-full rounded-[32px]"
-						/>
+						<div className="relative">
+							<Image
+								src="/images/grovbite-app.png"
+								alt="Grovbite weekly meal plan"
+								width={1320}
+								height={2868}
+								sizes="(max-width: 820px) 46vw, 236px"
+								className="block h-auto w-full rounded-[32px]"
+							/>
+							<DynamicIsland />
+						</div>
 					</div>
 				</div>
 			</div>

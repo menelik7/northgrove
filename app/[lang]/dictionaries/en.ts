@@ -44,7 +44,7 @@ export const en = {
   },
   products: {
     eyebrow: "First product",
-    body: "Northgrove builds and publishes its own products. The first is Grovbite, a smart meal-planning and grocery app that turns the week's cooking into a plan you can actually follow.",
+    body: "Northgrove builds and publishes its own products. The first is Grovbite, a family meal planner for iPhone and Android. It plans the week's dinners around your family's tastes and allergies, then builds the grocery list.",
     cta: "Visit grovbite.com",
   },
   founder: {
@@ -58,7 +58,7 @@ export const en = {
     body: "Questions, partnerships, or press. We'd love to hear from you.",
   },
   footer: {
-    address: "Tångane 13, 6812 Førde, Norway",
+    address: "Kvietunet 29, 6812 Førde, Norway",
   },
 };
 

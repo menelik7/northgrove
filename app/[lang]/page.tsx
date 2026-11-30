@@ -22,7 +22,7 @@ const organizationJsonLd = {
   foundingDate: "2026",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Tångane 13",
+    streetAddress: "Kvietunet 29",
     postalCode: "6812",
     addressLocality: "Førde",
     addressCountry: "NO",

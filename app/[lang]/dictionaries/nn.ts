@@ -45,7 +45,7 @@ export const nn: Dictionary = {
   },
   products: {
     eyebrow: "Første produkt",
-    body: "Northgrove byggjer og gjev ut sine eigne produkt. Det første er Grovbite, ein smart app for måltidsplanlegging og handleliste som gjer veka si matlaging om til ein plan du faktisk klarar å følgje.",
+    body: "Northgrove byggjer og gjev ut sine eigne produkt. Det første er Grovbite, ein middagsplanleggjar for familiar på iPhone og Android. Han planlegg middagane for veka rundt smaken og allergiane til familien, og lagar så handlelista.",
     cta: "Gå til grovbite.com",
   },
   founder: {
@@ -59,6 +59,6 @@ export const nn: Dictionary = {
     body: "Spørsmål, samarbeid eller presse. Vi høyrer gjerne frå deg.",
   },
   footer: {
-    address: "Tångane 13, 6812 Førde, Noreg",
+    address: "Kvietunet 29, 6812 Førde, Noreg",
   },
 };
